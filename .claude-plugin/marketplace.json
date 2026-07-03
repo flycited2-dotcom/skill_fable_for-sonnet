@@ -1,0 +1,13 @@
+{
+  "name": "fable-skills",
+  "owner": {
+    "name": "Alex Tsarev"
+  },
+  "plugins": [
+    {
+      "name": "fable-mind",
+      "source": "./",
+      "description": "Behavioral-protocol skills that lift Claude Sonnet 5 toward Fable 5 level across thinking, coding, review, design, business, and memory."
+    }
+  ]
+}

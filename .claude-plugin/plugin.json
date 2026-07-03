@@ -1,0 +1,8 @@
+{
+  "name": "fable-mind",
+  "description": "18 behavioral-protocol skills that lift Claude Sonnet 5 toward Fable 5 level: deep reasoning, idea generation, surgical coding, root-cause debugging, adversarial review, verification, subagent orchestration, UI design, prompts, SEO, marketing copy, data analysis, project steering, and compaction-proof session memory.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Alex Tsarev"
+  }
+}

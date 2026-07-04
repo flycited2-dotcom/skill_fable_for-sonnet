@@ -11,7 +11,7 @@ anti-rationalization tables, red flags, exit criteria.
 **As a plugin (recommended):**
 
 ```
-/plugin marketplace add <this-repo-url-or-path>
+/plugin marketplace add flycited2-dotcom/skill_fable_for-sonnet
 /plugin install fable-mind@fable-skills
 ```
 

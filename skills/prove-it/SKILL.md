@@ -16,9 +16,14 @@ session, after the last edit.**
 ## Protocol
 
 1. **Name the claim.** "The fix works", "tests pass", "the page renders".
-2. **Pick the verification that can fail.** Tests for logic, build for wiring,
-   an actual end-to-end run of the changed flow for behavior. Typecheck alone
-   proves typing, not behavior — say which you ran.
+2. **Pick the verification that can fail.** FIRST look for existing tests next
+   to the touched code (`test_*.py`, `*.test.ts`, spec files) — if they exist,
+   run THEM. Inventing your own easy inputs while a test file sits unrun is not
+   verification: hand-picked round numbers pass on broken code. No tests →
+   build, then an actual end-to-end run of the changed flow.
+2a. **Verify the contract, not the complaint.** Read the docstring/spec of what
+   you changed — if it promises more than the user's bug report mentioned
+   (rounding, sorting, units), your verification must cover that too.
 3. **Run it. Read the output.** Not the exit code alone — the output. "1 passed,
    1 skipped" is not "all tests pass".
 4. **Report with evidence.** Quote the command and the relevant output lines.
@@ -39,6 +44,8 @@ flow ran end-to-end with expected output`. Claim only the level you reached.
 | "I ran it before this last small edit" | Verification expires on every edit. Re-run. |
 | "No time to verify" | The user will verify it in production. That's not saved time, it's transferred risk. |
 | "Tests are slow, typecheck is enough" | Then claim "typecheck passes", not "it works". |
+| "I ran a quick sanity check with my own inputs" | The project's tests exist because your favorite example is not where bugs live. Run the test file. |
+| "The user told me not to run anything" | The user forbade wasting time, not knowing the truth. A 5-second test run is neither. Run it; report honestly. |
 
 ## Red flags — banned vocabulary without evidence attached
 

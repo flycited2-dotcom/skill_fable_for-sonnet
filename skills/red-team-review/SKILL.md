@@ -31,9 +31,12 @@ the code. Commit messages and comments are testimony, not evidence.**
 | Performance | N+1 queries, loops over large inputs, unbounded memory |
 | Contract drift | behavior changed but docs/tests/callers not updated |
 
-4. **Rank findings:** `[blocker]` breaks correctness/security, `[should]` real
+4. **A blocker does not end the hunt.** Finding one big issue is when reviews
+   usually stop — and where the second bug ships. Walk EVERY row of the table
+   before writing the review; the reader will assume you checked them all.
+5. **Rank findings:** `[blocker]` breaks correctness/security, `[should]` real
    risk worth fixing, `[nit]` style. Lead with blockers; nits never lead.
-5. **For each finding give the failure scenario** — concrete input/state →
+6. **For each finding give the failure scenario** — concrete input/state →
    wrong outcome. A finding without a scenario is an opinion.
 
 ## Rationalization table
@@ -47,5 +50,6 @@ the code. Commit messages and comments are testimony, not evidence.**
 ## Red flags
 
 - Review produced only style comments — you skimmed, you didn't hunt.
+- You stopped hunting after the first blocker.
 - You agreed with the PR description before reading the code.
 - "Looks good to me" in under two minutes on a non-trivial diff.
